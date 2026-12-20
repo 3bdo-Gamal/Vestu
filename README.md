@@ -178,6 +178,22 @@ No frameworks on the frontend — just HTML, CSS, JavaScript, and a lot of late 
 
 ---
 
+## A Note on the Code
+
+You'll find charming relics everywhere in this codebase — a `.env` file committed to the repo with the MongoDB password and a 500-character JWT secret right there for the world to see, `node_modules/` tracked in git because nobody thought to add a `.gitignore`, and an auth page called `authP.html` (nobody remembers what the P stands for).
+
+The commit messages tell their own story: `Vestu`, `logInSuccess🐱‍💻`, `logToken&pageRightStart`, `pChanges`, `deletingOldFront`, `npm,express,bagrab a puch`, `ppcart`, `cartPage🛒`, `changeC`, and finally — the last commit on discussion day — just `"last"`. One PR branch is called `Mennaaaaaaaaaa`. Another is called `hagag`.
+
+Inside the code, someone left an Arabic comment in the category controller saying `علشان اعمل تيست عليهااااااااا` ("so I can testttttttt it"), and in the product controller there's a block of commented-out code with the note `مين عمل كومنت لدول ؟؟؟` ("who commented these out???") — a question that was never answered.
+
+The project itself lived across two different repos because somewhere along the way we decided to start fresh on a new one instead of continuing where we started. The frontend is served with `express.static` out of a folder literally called `FrontEnd/`, and the backend has seven controllers, seven route files, and two middleware files that were mostly written in a 48-hour sprint before the discussion day.
+
+If you look at the git log, you'll see the whole team pushing commits at 2 AM, 3 AM, 5 AM — Abdo wiring up the cart at 2:11 AM, Merna finishing the checkout page at 11:55 AM on the last day, and the final `"last"` commit landing at 2:53 PM, just hours before we had to present.
+
+None of it is meant to be refactored or cleaned up. It's a snapshot of our third year — our first full-stack app, our first real REST API, our first time dealing with JWT tokens and Mongoose schemas, pulling all-nighters to wire everything together, and having a great time doing it.
+
+---
+
 ## The Team
 
 | Name | Responsibility |
